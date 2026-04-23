@@ -1,0 +1,2 @@
+# first
+ini pertama kali
